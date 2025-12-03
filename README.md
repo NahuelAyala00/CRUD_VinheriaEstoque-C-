@@ -147,25 +147,6 @@ A criação do banco e da tabela é feita automaticamente pelo Entity Framework 
 ```csharp
 db.Database.EnsureCreated();
 ```
-
----
-
-## 📝 Sugestão de evidências para a entrega (FIAP)
-
-Para o relatório/documento (.docx), recomenda-se incluir:
-
-1. **Screenshot do menu inicial** da aplicação.
-2. **Screenshot do cadastro de produto** (opção 2 preenchida).
-3. **Screenshot da listagem de produtos** (opção 1 após cadastro).
-4. **Screenshot da atualização** de um produto (opção 3).
-5. **Screenshot da exclusão** de um produto (opção 4).
-6. Trechos de código de:
-   - `Produto.cs`
-   - `VinheriaContext.cs`
-   - `Program.cs` (principalmente o menu e uma operação de CRUD)
-
----
-
 ## 📚 Tecnologias Utilizadas
 
 - C# (.NET Console)
